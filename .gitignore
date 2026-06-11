@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+
+# Java
+target/
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
