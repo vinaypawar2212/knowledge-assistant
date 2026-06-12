@@ -1,0 +1,9 @@
+Spring Boot is a Java framework developed by VMware.
+
+Microservices are independently deployable services.
+
+JWT is a token-based authentication mechanism.
+
+Docker is a containerization platform.
+
+PostgreSQL is a relational database.
