@@ -5,8 +5,10 @@ client = chromadb.PersistentClient(
 )
 
 collection = client.get_or_create_collection(
-    name="knowledge"
+    name="knowledge_base"
 )
 
+
 def get_collection():
+
     return collection

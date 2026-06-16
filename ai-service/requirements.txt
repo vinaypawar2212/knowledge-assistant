@@ -6,3 +6,5 @@ langchain-text-splitters
 chromadb
 ollama
 python-dotenv
+pypdf
+python-multipart
